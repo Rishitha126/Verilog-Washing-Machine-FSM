@@ -1,4 +1,3 @@
-<img width="363" height="224" alt="Screenshot 2026-06-19 224746" src="https://github.com/user-attachments/assets/8c0b9e40-22bd-4ca4-94f0-720cbd9c2105" />
 # Automatic Washing Machine Control System using Verilog HDL
 
 ## Overview
@@ -7,7 +6,7 @@ This project implements an Automatic Washing Machine Controller using Verilog HD
 
 ## FSM Diagram
 
-(Add your FSM image here)
+<img width="363" height="224" alt="Screenshot 2026-06-19 224746" src="https://github.com/user-attachments/assets/8c0b9e40-22bd-4ca4-94f0-720cbd9c2105" />
 
 ## Features
 
@@ -37,6 +36,15 @@ The design was successfully simulated and verified in Xilinx Vivado. All state t
 - washing_fsm_tb.v
 - Project_Report.pdf
 
-## Author
+.
 
-B. Rishitha
+## Author
+Rishitha Bonthu
+
+🔗 GitHub: https://github.com/Rishitha126
+
+🔗 LinkedIn: https://www.linkedin.com/in/rishitha-bonthu-7ab34731b/
+
+📧 Aspiring VLSI & RTL Design Engineer | Digital Design | Verilog | ASIC Design
+
+
